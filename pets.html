@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dog Adoption</title>
+
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fffaf3;
+}
+
+
+header {
+    background: #ff8c42;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+/* BIGGER HEADING */
+#mainTitle {
+    font-size: 3.2rem;
+    margin: 0 0 8px 0;
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+#subtitle {
+    font-size: 1.4rem;
+    margin: 0;
+    opacity: 0;
+    transform: translateY(-15px);
+}
+
+
+/* FILTER */
+.filter-bar {
+    text-align: center;
+    margin: 20px;
+}
+
+
+.filter-btn {
+    padding: 10px 15px;
+    border: none;
+    margin: 5px;
+    background: #fdcc9b;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+}
+
+
+.filter-btn.active {
+    background: #ff8c42;
+    color: white;
+}
+
+
+/* CONTAINER */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+
+/* CARD */
+.card {
+    display: flex;
+    width: 520px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    position: relative;
+}
+
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+
+.card img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+.card-content {
+    padding: 15px;
+    flex: 1;
+}
+
+
+.card-content h3 {
+    color: #ff8c42;
+    margin: 5px 0;
+}
+
+
+.card-content p {
+    margin: 6px 0;
+}
+
+
+/* BADGE */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+
+.adopt-btn {
+    display: inline-block;
+    padding: 10px 10px;
+    background: #ff8c42;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+
+.adopt-btn:hover {
+    background: #e6762f;
+}
+
+
+.disabled-btn {
+    background: #ccc;
+    pointer-events: none;
+}
+
+.heading-animate {
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+</style>
+
+
+</head>
+<body>
+
+
+<header>
+    <h1 id="mainTitle">🐶 Adopt a Dog</h1>
+    <p id="subtitle">Give them a loving home</p>
+</header>
+
+<div class="filter-bar">
+    <button class="filter-btn active" onclick="filterDogs('all', event)">All</button>
+    <button class="filter-btn" onclick="filterDogs('Male', event)">Male</button>
+    <button class="filter-btn" onclick="filterDogs('Female', event)">Female</button>
+    <button class="filter-btn" onclick="filterDogs('Home', event)"><a href="index.html" style="text-decoration: none; color: black;">Home</a></button>
+    
+</div>
+
+<div class="container" id="dogContainer"></div>
+
+
+<script> 
+const dogs = [
+    { name: "Buddy", breed: "Indie", gender: "Male", adopted: false, img: "https://tse3.mm.bing.net/th/id/OIP.T-5CCGxvO-GieiETnOIijAHaE8?pid=Api&P=0&h=180" },
+    { name: "Luna", breed: "Indie", gender: "Female", adopted: true, img: "https://tse1.mm.bing.net/th/id/OIP.IQaMASpMcyyb1gPh6nDzHgHaFj?pid=Api&P=0&h=180" },
+    { name: "Max", breed: "Indie", gender: "Male", adopted: false, img: "https://tse4.mm.bing.net/th/id/OIP.fXQ2hw2A69OGE8JDfDmG8AHaFj?pid=Api&P=0&h=180" },
+    { name: "Bella", breed: "Indie", gender: "Female", adopted: false, img: "https://tse4.mm.bing.net/th/id/OIP.5WUDXFUv90OvHPyEPQ8b8AHaEK?pid=Api&P=0&h=180" }
+];
+
+
+const container = document.getElementById("dogContainer");
+
+
+function displayDogs(list) {
+    container.innerHTML = "";
+
+
+    list.forEach(dog => {
+        const card = document.createElement("div");
+        card.classList.add("card");
+
+
+        card.innerHTML = `
+            ${dog.adopted ? `<div class="badge">Adopted</div>` : ""}
+            <img src="${dog.img}">
+            <div class="card-content">
+                <h3>${dog.name}</h3>
+                <p>🐾 <b>Breed:</b> ${dog.breed}</p>
+                <p>⚥ <b>Gender:</b> ${dog.gender}</p>
+                ${dog.adopted 
+                    ? `<span class="adopt-btn disabled-btn">Already Adopted</span>` 
+                    : `<a href="adoption_form.html?dog=${dog.name}" class="adopt-btn">Adopt</a>`}
+            </div>
+        `;
+
+
+        container.appendChild(card);
+    });
+}
+
+
+function filterDogs(type, event) {
+    document.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("active"));
+    event.target.classList.add("active");
+
+
+    if (type === "all") {
+        displayDogs(dogs);
+    } else {
+        const filtered = dogs.filter(d => d.gender === type);
+        displayDogs(filtered);
+    }
+}
+
+
+displayDogs(dogs);
+
+document.addEventListener("DOMContentLoaded", () => {
+  const title = document.getElementById("mainTitle");
+  const subtitle = document.getElementById("subtitle");
+
+  function animateHeading(element, delay = 0) {
+    if (!element) return;
+
+    setTimeout(() => {
+      element.style.opacity = "0";
+      element.style.transform = "translateY(-20px)";
+
+      void element.offsetWidth;
+
+      element.classList.add("heading-animate");
+    }, delay);
+  }
+
+  animateHeading(title, 50);
+
+  animateHeading(subtitle, 200);
+});
+</script>
+
+
+</body>
+</html>

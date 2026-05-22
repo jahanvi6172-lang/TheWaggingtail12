@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Shelter - The Wagging Tail</title>
+    <link rel="stylesheet" href="shelter.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <!-- Paw SVG icon replacing emoji -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="#e85d04">
+                <circle cx="4.5" cy="9.5" r="2.5"/>
+                <circle cx="9" cy="5.5" r="2.5"/>
+                <circle cx="15" cy="5.5" r="2.5"/>
+                <circle cx="19.5" cy="9.5" r="2.5"/>
+                <path d="M17.34 14.86c-.87-1.02-1.6-1.89-2.48-2.91-.46-.54-1.05-1.08-1.75-1.32-.11-.04-.22-.07-.33-.09-.25-.04-.52-.04-.78-.04s-.53 0-.79.05c-.11.02-.22.05-.33.09-.7.24-1.28.78-1.75 1.32-.87 1.02-1.6 1.89-2.48 2.91-1.31 1.31-2.92 2.76-2.62 4.79.29 1.02 1.02 2.03 2.33 2.32.73.15 3.06-.44 5.52-.44h.02c2.45 0 4.79.58 5.52.44 1.31-.29 2.04-1.3 2.33-2.32.31-2.04-1.3-3.49-2.61-4.8z"/>
+            </svg>
+            The Wagging Tail
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <!-- Hamburger SVG icon replacing emoji -->
+        <label for="menu-toggle" class="hamburger">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2" stroke-linecap="round">
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+        </label>
+
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about_us.html">About Us</a></li>
+                <li><a href="adopt.html">Adopt</a></li>
+                <li><a href="donate.html">Donate</a></li>
+                <li><a href="volunteer.html">Volunteer</a></li>
+                <li><a href="medical.html">Rescue &amp; medical help</a></li>
+                <li><a href="shelter.html">Shelter</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-content">
+
+        <!-- 1. HERO SECTION -->
+        <section class="reg-hero">
+            <img src="img/register2.jpg.jpeg" alt="Hero background" class="reg-hero-bg">
+            <div class="reg-hero-overlay"></div>
+
+            <div class="reg-hero-content">
+                <div class="reg-hero-left">
+                    <h1>Register Your Shelter Today</h1>
+                    <div class="orange-line"></div>
+                    <p class="hero-desc">Join 50+ shelters making a difference. Let's work together to connect every dog with their forever home.</p>
+                    <a href="#register-form" class="cta-button">Start Registration</a>
+
+                </div>
+
+                <div class="reg-hero-right">
+                    <div class="info-card border-orange">
+                        <h3>Verified Platform</h3>
+                        <p>We ensure every shelter is verified for trust. Adopters know they are talking to real people.</p>
+                    </div>
+                    <div class="info-card border-teal">
+                        <h3>Forever Free to Use</h3>
+                        <p>No hidden fees. Free profiles for all shelters and open access to volunteers.</p>
+                    </div>
+                    <div class="info-card border-orange">
+                        <h3>10% Donation Reward</h3>
+                        <p>When users donate money through our platform to — we give 10% of the donation as a bonus reward to shelters who are most active on our platform.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PROCESS BAND SECTION -->
+        <section class="process-band">
+            <div class="band-content">
+                <div class="band-text">
+                    <h2>How the Process Works</h2>
+                    <div class="orange-line short-line"></div>
+                    <p>Follow a simple 4-step journey to get your shelter online and start receiving help.</p>
+                </div>
+                <div class="band-icons">
+                    <a href="#step-1" class="icon-box">
+                        <span class="svg-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                        </span>
+                        <span class="icon-label">Profile</span>
+                    </a>
+                    <a href="#step-2" class="icon-box">
+                        <span class="svg-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle><line x1="21.17" y1="8" x2="12" y2="8"></line><line x1="3.95" y1="6.06" x2="8.54" y2="14"></line><line x1="10.88" y1="21.94" x2="15.46" y2="14"></line></svg>
+                        </span>
+                        <span class="icon-label">Needs</span>
+                    </a>
+                    <a href="#step-3" class="icon-box">
+                        <span class="svg-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </span>
+                        <span class="icon-label">Connect</span>
+                    </a>
+                    <a href="#step-4" class="icon-box">
+                        <span class="svg-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </span>
+                        <span class="icon-label">Fund</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+       
+        <section class="steps-section">
+            <div class="steps-container">
+
+                <div class="step-row" id="step-1">
+                    <div class="step-text">
+                        <div class="bg-number">01</div>
+                        <div class="step-details">
+                            <span class="step-topic">GET STARTED</span>
+                            <h2>Create Your Profile</h2>
+                            <p>Sign up easily by providing basic details about your shelter, location, and the incredible work you do. A verified profile adds trust and helps adopters find you immediately.</p>
+                            <a href="#register-form" class="text-link">Register Now &#x2192;</a>
+                        </div>
+                    </div>
+                    <div class="step-img">
+                        <img src="img/register5.jpg.jpeg" alt="Shelter Profile">
+                    </div>
+                </div>
+
+                <div class="step-row reverse" id="step-2">
+                    <div class="step-text">
+                        <div class="bg-number">02</div>
+                        <div class="step-details">
+                            <span class="step-topic">SHELTER ESSENTIALS</span>
+                            <h2>Share Your Needs</h2>
+                            <p>Tell us about your capacity, the types of dogs you rescue, and your most urgent requirements. Since we handle matching manually, this helps us find the exact right supporters for you.</p>
+                            <a href="#register-form" class="text-link">Register Now &#x2192;</a>
+                        </div>
+                    </div>
+                    <div class="step-img">
+                        <img src="img/raise.jpeg" alt="Happy Dogs">
+                    </div>
+                </div>
+
+                <div class="step-row" id="step-3">
+                    <div class="step-text">
+                        <div class="bg-number">03</div>
+                        <div class="step-details">
+                            <span class="step-topic">THE CONNECTION</span>
+                            <h2>Receive Verified Matches</h2>
+                            <p>We handle adoption inquiries and adopter screening on our end. We'll introduce you directly to serious, vetted families who are ready to give your dogs a forever home.</p>
+                            <a href="#register-form" class="text-link">Register Now &#x2192;</a>
+                        </div>
+                    </div>
+                    <div class="step-img">
+                        <img src="img/rgister3.jpg.jpeg" alt="Connecting Adopters">
+                    </div>
+                </div>
+
+                <div class="step-row reverse" id="step-4">
+                    <div class="step-text">
+                        <div class="bg-number">04</div>
+                        <div class="step-details">
+                            <span class="step-topic">COMMUNITY SUPPORT</span>
+                            <h2>Receive Donations Rewards</h2>
+                            <p>Donations made through our platform go directly to your shelter. Plus our most active shelters receive an additional 10% bonus from total platform donations every month.</p>
+                            <a href="#register-form" class="text-link">Register Now &#x2192;</a>
+                        </div>
+                    </div>
+                    <div class="step-img">
+                        <img src="img/donation.jpg.jpeg" alt="Receiving Donations">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="benefits-standalone">
+            <div class="container text-center">
+                <h2>Everything You Need To Grow</h2>
+                <div class="orange-line center-line"></div>
+                <p class="standalone-desc">Register today and unlock tools designed to make shelter management and adoptions easier.</p>
+
+                <div class="benefits-img-grid">
+
+                    <div class="img-card">
+                        <img src="img/bonus.jpeg" alt="Bonus Reward">
+                        <div class="img-card-body border-orange">
+                            <h4>10% Bonus Reward</h4>
+                            <p>Most active shelters receive 10% of total platform donations every month as a performance bonus.</p>
+                        </div>
+                    </div>
+
+                    <div class="img-card">
+                        <img src="img/inqueyregister.jpg.jpeg" alt="Volunteer Support">
+                        <div class="img-card-body border-teal">
+                            <h4>Personalized Matching</h4>
+                            <p>We manually handle queries to connect you with serious, verified adopters looking to give forever homes.</p>
+                        </div>
+                    </div>
+
+                    <div class="img-card">
+                        <img src="img/volunteer.jpg.jpeg" alt="Community">
+                        <div class="img-card-body border-orange">
+                            <h4>Volunteer Connection</h4>
+                            <p>Get instant support from passionate volunteers to help with rescues, care, and daily shelter operations.</p>
+                        </div>
+                    </div>
+
+                    <div class="img-card">
+                        <img src="img/registerspotlight.png" alt="Spotlight">
+                        <div class="img-card-body border-teal">
+                            <h4>Monthly Spotlight</h4>
+                            <p>Get featured across our network and social media platforms to drastically increase your shelter's visibility.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="standard-form-section" id="register-form">
+            <div class="form-bg"></div>
+            <div class="form-overlay"></div>
+
+            <div class="container form-container-relative">
+                <div class="centered-form-wrapper">
+                    <div class="form-header-text">
+                        <h2>Register Your Shelter</h2>
+                        <div class="orange-line center-line"></div>
+                        <p>Welcome! Give us the important basics about your shelter so we can start matching you with adopters.</p>
+                    </div>
+
+                    <form id="std-shelterForm" class="std-form">
+                        <div class="std-form-row">
+                            <div class="std-group full-width">
+                                <label>Shelter Name *</label>
+                                <input type="text" placeholder="e.g. Happy Paws Foundation" required>
+                            </div>
+                        </div>
+
+                        <div class="std-form-row">
+                            <div class="std-group">
+                                <label>Email Address *</label>
+                                <input type="email" placeholder="shelter@email.com" required>
+                            </div>
+                            <div class="std-group">
+                                <label>Phone Number *</label>
+                                <input type="tel" placeholder="+91 98765 43210" required>
+                            </div>
+                        </div>
+
+                        <div class="std-form-row">
+                            <div class="std-group">
+                                <label>City *</label>
+                                <input type="text" placeholder="Mumbai" required>
+                            </div>
+                            <div class="std-group">
+                                <label>State *</label>
+                                <input type="text" placeholder="Maharashtra" required>
+                            </div>
+                        </div>
+
+                        <div class="std-form-row">
+                            <div class="std-group full-width">
+                                <label>Current Number of Dogs Rescued *</label>
+                                <input type="number" placeholder="50" required>
+                            </div>
+                        </div>
+
+                        <div class="std-form-row">
+                            <div class="std-group full-width">
+                                <label>About Your Mission *</label>
+                                <textarea placeholder="Tell us briefly about your history and needs..." required></textarea>
+                            </div>
+                        </div>
+
+                        <div id="std-success" class="std-success-msg" style="display: none;">
+                            <span class="success-icon">
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                                </svg>
+                            </span>
+                            Registration successful! Our team will reach you soon.
+                        </div>
+
+                        <button type="submit" id="std-submitBtn" class="std-submit-btn">Submit Registration</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-section">
+                <h3>The Wagging Tail</h3>
+                <p>Rescuing, feeding, treating, and finding homes for stray dogs.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="adopt.html">Adopt a Dog</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                    <li><a href="volunteer.html">Volunteer</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: hello@wagging-tail.org</p>
+                <p>Phone: +91 99207 77536</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/TheAsherHouse" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H8.08v-2.89h2.36V9.41c0-2.33 1.39-3.62 3.52-3.62 1.02 0 2.09.18 2.09.18v2.3h-1.18c-1.17 0-1.53.73-1.53 1.48v1.77h2.61l-.42 2.89h-2.19v6.99C18.34 21.12 22 16.99 22 12z"/>
+                        </svg>
+                    </a>
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/wsdindia/">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2c1.65 0 3 1.35 3 3v10c0 1.65-1.35 3-3 3H7c-1.65 0-3-1.35-3-3V7c0-1.65 1.35-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-2.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+                        </svg>
+                    </a>
+                    <!-- Twitter -->
+                    <a href="https://twitter.com/DogsTrust">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 001.88-2.37 8.59 8.59 0 01-2.72 1.04 4.28 4.28 0 00-7.3 3.9A12.14 12.14 0 013 4.79a4.28 4.28 0 001.32 5.71 4.25 4.25 0 01-1.94-.54v.05a4.28 4.28 0 003.44 4.19 4.3 4.3 0 01-1.93.07 4.28 4.28 0 004 2.97A8.6 8.6 0 012 19.54a12.14 12.14 0 006.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.39-.01-.58A8.72 8.72 0 0022.46 6z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            &copy; 2026 The Wagging Tail. All rights reserved.
+        </div>
+    </footer>
+ 
+
+
+        <script>
+
+
+let ctaBtns = document.querySelectorAll(".cta-button");
+
+ctaBtns.forEach(function(btn){
+    btn.addEventListener("mouseover", function(){
+        btn.style.backgroundColor = "#e85d04";
+        btn.style.color = "white";
+        btn.style.borderRadius = "30px";
+        btn.style.transform = "scale(1.05)";
+    });
+
+    btn.addEventListener("mouseout", function(){
+        btn.style.backgroundColor = "";
+        btn.style.color = "";
+        btn.style.borderRadius = "";
+        btn.style.transform = "scale(1)";
+    });
+});
+
+let textLinks = document.querySelectorAll(".text-link");
+
+textLinks.forEach(function(link){
+
+    link.addEventListener("mouseover", function(){
+        link.style.backgroundColor = "#e85d04";
+        link.style.color = "white";
+        link.style.padding = "8px 14px";
+        link.style.borderRadius = "20px";
+        link.style.transform = "scale(1.05)";
+        link.style.transition = "0.25s";
+        
+    });
+
+    link.addEventListener("mouseout", function(){
+        link.style.backgroundColor = "";
+        link.style.color = "";
+        link.style.padding = "";
+        link.style.borderRadius = "";
+        link.style.transform = "scale(1)";
+    });
+
+});
+
+
+
+let shelterForm = document.getElementById("std-shelterForm");
+shelterForm.addEventListener("submit", function(event){
+    event.preventDefault();
+    let shelterName = document.querySelector('input[type="text"]').value;
+    let email = document.querySelector('input[type="email"]').value;
+    let phone = document.querySelector('input[type="tel"]').value;
+    let city = document.querySelectorAll('input[type="text"]')[1].value;
+    let state = document.querySelectorAll('input[type="text"]')[2].value;
+    let dogs = document.querySelector('input[type="number"]').value;
+    let mission = document.querySelector("textarea").value;
+    let message =
+    "Shelter Name: " + shelterName +
+    " Phone: " + phone +
+    " Email: " + email +
+    " City: " + city +
+    " State: " + state +
+    " Dogs: " + dogs +
+    " Mission: " + mission;
+    window.open("https://wa.me/917814580259?text=" + message);
+   
+});
+
+
+
+let iconBoxes = document.querySelectorAll(".icon-box");
+iconBoxes.forEach(function(box){
+    box.addEventListener("mouseover", function(){
+        box.style.transform = "translateY(-2px)";
+        box.style.transition = "0.3s";
+        box.style.boxShadow = "0 8px 20px rgba(0,0,0,0.15)";
+    });
+
+    box.addEventListener("mouseout", function(){
+        box.style.transform = "translateY(0px)";
+        box.style.boxShadow = "none";
+    });
+
+});
+
+
+</script>
+
+
+
+</body>
+</html>

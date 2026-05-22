@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donatation Form</title>
+    <link rel="stylesheet" href="donate_form.css" />
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-tag"> The Wagging Tail</div>
+        <h1>Every Rupee Gives a<br><span>Stray Dog a Second Chance</span></h1>
+        <p>Your donation feeds, heals, and rehomes vulnerable street dogs across India. 100% transparent. 80G tax
+            exempted.</p>
+    </header>
+    <div class="wrap">
+        <p class="form-title">Make Your Donation</p>
+        <p class="form-sub">Secure · Instant confirmation</p>
+
+        <div class="sec-label">Donation frequency</div>
+        <div class="freq-tabs">
+            <button class="freq-btn active" onclick="setFreq(this,'one-time')">One-time</button>
+            <button class="freq-btn" onclick="setFreq(this,'monthly')">Monthly</button>
+            <button class="freq-btn" onclick="setFreq(this,'quarterly')">Quarterly</button>
+        </div>
+
+        <div class="sec-label">Choose amount</div>
+        <div class="amount-grid">
+            <button class="preset-btn" onclick="setAmt(this,200)"><span class="amt">Rs. 200</span><span
+                    class="lbl">Feeds 1 dog</span></button>
+            <button class="preset-btn active" onclick="setAmt(this,500)"><span class="amt">Rs. 500</span><span
+                    class="lbl">Vaccination</span></button>
+            <button class="preset-btn" onclick="setAmt(this,1000)"><span class="amt">Rs. 1,000</span><span
+                    class="lbl">Vet checkup</span></button>
+            <button class="preset-btn" onclick="setAmt(this,2500)"><span class="amt">Rs. 2,500</span><span
+                    class="lbl">Surgery aid</span></button>
+            <button class="preset-btn" onclick="setAmt(this,5000)"><span class="amt">Rs. 5,000</span><span
+                    class="lbl">Foster care</span></button>
+            <button class="preset-btn" onclick="setAmt(this,10000)"><span class="amt">Rs. 10,000</span><span
+                    class="lbl">Sponsor dog</span></button>
+        </div>
+        <div class="custom-wrap">
+            <span class="currency">Rs.</span>
+            <input type="number" id="customAmount" placeholder="Enter custom amount" min="1"
+                oninput="onCustomAmt(this)" />
+        </div>
+
+        <hr class="divider" />
+
+        <div class="sec-label">Your details</div>
+        <div class="form-row">
+            <div class="field">
+                <label>First name <span class="req">*</span></label>
+                <input type="text" id="firstName" placeholder="Amit" />
+                <div class="field-err" id="firstName-err">Please enter your first name.</div>
+            </div>
+            <div class="field">
+                <label>Last name <span class="req">*</span></label>
+                <input type="text" id="lastName" placeholder="Sharma" />
+                <div class="field-err" id="lastName-err">Please enter your last name.</div>
+            </div>
+        </div>
+        <div class="field">
+            <label>Email address <span class="req">*</span></label>
+            <input type="email" id="email" placeholder="amit@example.com" />
+            <div class="field-err" id="email-err">Please enter a valid email address.</div>
+        </div>
+        <div class="field">
+            <label>Phone number <span class="req">*</span></label>
+            <input type="tel" id="phone" placeholder="98765 43210" maxlength="10" />
+            <div class="field-err" id="phone-err">Please enter a valid phone number.</div>
+        </div>
+        <div class="form-row">
+            <div class="field">
+                <label>City</label>
+                <input type="text" id="city" placeholder="Ludhiana" />
+            </div>
+            <div class="field">
+                <label>State</label>
+                <select id="state">
+                    <option value="">Select state</option>
+                    <option value="PB" selected>Punjab</option>
+                    <option value="HR">Haryana</option>
+                    <option value="DL">Delhi</option>
+                    <option value="UP">Uttar Pradesh</option>
+                    <option value="MH">Maharashtra</option>
+                    <option value="KA">Karnataka</option>
+                    <option value="TN">Tamil Nadu</option>
+                    <option value="GJ">Gujarat</option>
+                    <option value="RJ">Rajasthan</option>
+                    <option value="WB">West Bengal</option>
+                    <option value="MP">Madhya Pradesh</option>
+                </select>
+            </div>
+        </div>
+        <div class="field">
+            <label>PAN number <span style="color:#8a7468;font-weight:400;font-size:11px;"></span></label>
+            <input type="text" id="pan" placeholder="ABCDE1234F" maxlength="10" style="text-transform:uppercase;" />
+            <div class="field-err" id="pan-err">Please enter a valid PAN (e.g. ABCDE1234F).</div>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="sec-label">Payment method</div>
+        <div class="pay-tabs">
+            <button class="pay-tab active" onclick="setPayMethod('card',this)">
+                <i class="ti ti-credit-card"></i><span class="plbl">Card</span>
+            </button>
+            <button class="pay-tab" onclick="setPayMethod('upi',this)">
+                <i class="ti ti-device-mobile"></i><span class="plbl">UPI</span>
+            </button>
+            <button class="pay-tab" onclick="setPayMethod('netbanking',this)">
+                <i class="ti ti-building-bank"></i><span class="plbl">Net banking</span>
+            </button>
+            <button class="pay-tab" onclick="setPayMethod('wallet',this)">
+                <i class="ti ti-wallet"></i><span class="plbl">Wallet</span>
+            </button>
+        </div>
+
+        <div class="pay-panel active" id="panel-card">
+            <div class="field card-wrap">
+                <label>Card number <span class="req">*</span></label>
+                <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19"
+                    oninput="fmtCard(this)" style="padding-right:100px;" />
+                <div class="card-icons">
+                    <div class="ci visa">VISA</div>
+                    <div class="ci mc">MC</div>
+                    <div class="ci amex">AMEX</div>
+                </div>
+                <div class="field-err" id="cardNumber-err">Please enter a valid 16-digit card number.</div>
+            </div>
+            <div class="field">
+                <label>Cardholder name <span class="req">*</span></label>
+                <input type="text" id="cardName" placeholder="Amit Sharma" />
+                <div class="field-err" id="cardName-err">Please enter the name on your card.</div>
+            </div>
+            <div class="expiry-cvv">
+                <div class="field">
+                    <label>Expiry <span class="req">*</span></label>
+                    <input type="text" id="expiry" placeholder="MM / YY" maxlength="7" oninput="fmtExpiry(this)" />
+                    <div class="field-err" id="expiry-err">Invalid expiry date.</div>
+                </div>
+                <div class="field">
+                    <label>CVV <span class="req">*</span></label>
+                    <input type="password" id="cvv" placeholder="..." maxlength="4" />
+                    <div class="field-err" id="cvv-err">Please enter CVV.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pay-panel" id="panel-upi">
+            <div class="upi-info">Pay via any UPI app — Google Pay, PhonePe, Paytm, BHIM, or bank UPI.</div>
+            <div class="field">
+                <label>UPI ID <span class="req">*</span></label>
+                <input type="text" id="upiId" placeholder="yourname@upi" />
+                <div class="field-err" id="upiId-err">Please enter a valid UPI ID.</div>
+            </div>
+            <p style="font-size:12px;color:#8a7468;margin-bottom:12px;">We will send a payment request to your UPI app.
+                Approve within 10 minutes.</p>
+        </div>
+
+        <div class="pay-panel" id="panel-netbanking">
+            <div class="field">
+                <label>Select your bank</label>
+                <div class="bank-grid">
+                    <button class="bank-btn" onclick="selBank(this)">SBI</button>
+                    <button class="bank-btn" onclick="selBank(this)">HDFC</button>
+                    <button class="bank-btn" onclick="selBank(this)">ICICI</button>
+                    <button class="bank-btn" onclick="selBank(this)">Axis Bank</button>
+                    <button class="bank-btn" onclick="selBank(this)">PNB</button>
+                    <button class="bank-btn" onclick="selBank(this)">Kotak</button>
+                    <button class="bank-btn" onclick="selBank(this)">Bank of Baroda</button>
+                    <button class="bank-btn" onclick="selBank(this)">Canara</button>
+                    <button class="bank-btn" onclick="selBank(this)">Other</button>
+                </div>
+                <input type="text" id="otherBank" placeholder="Enter bank name" style="display:none;" />
+                <div class="field-err" id="bank-err">Please select a bank.</div>
+            </div>
+        </div>
+
+        <div class="pay-panel" id="panel-wallet">
+            <div class="field">
+                <label>Select wallet</label>
+                <div class="bank-grid">
+                    <button class="bank-btn" onclick="selBank(this)">Paytm</button>
+                    <button class="bank-btn" onclick="selBank(this)">PhonePe</button>
+                    <button class="bank-btn" onclick="selBank(this)">Amazon Pay</button>
+                    <button class="bank-btn" onclick="selBank(this)">MobiKwik</button>
+                    <button class="bank-btn" onclick="selBank(this)">Airtel Money</button>
+                    <button class="bank-btn" onclick="selBank(this)">Freecharge</button>
+                </div>
+                <div class="field-err" id="wallet-err">Please select a wallet.</div>
+            </div>
+            <div class="field">
+                <label>Registered mobile <span class="req">*</span></label>
+                <input type="tel" id="walletPhone" placeholder="98765 43210" maxlength="10" />
+                <div class="field-err" id="walletPhone-err">Please enter your registered mobile number.</div>
+            </div>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="chk-group">
+            <input type="checkbox" id="chk80g" />
+            <label for="chk80g">I would like to receive an 80G tax exemption certificate for this donation.</label>
+        </div>
+        <div class="chk-group">
+            <input type="checkbox" id="chkUpdates" checked />
+            <label for="chkUpdates">Send me impact updates and newsletters about the dogs I am helping.</label>
+        </div>
+        <div class="chk-group">
+            <input type="checkbox" id="chkTerms" />
+            <label for="chkTerms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a> of
+                The Wagging Tail . <span class="req">*</span></label>
+        </div>
+        <div class="field-err" id="terms-err" style="margin-bottom:10px;">You must agree to the terms to donate.</div>
+
+        <button class="submit-btn" id="submitBtn" onclick="handleDonate()">
+            <span id="btnText">Donate <span id="btnAmount">Rs. 500</span> now</span>
+            <div class="spinner" id="btnSpinner"></div>
+        </button>
+
+    </div>
+
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-card">
+            <div class="success-icon"><i class="ti ti-check"></i></div>
+            <div class="success-amt" id="successAmount">Rs. 500</div>
+            <div class="txn-id" id="txnId">TXN#PFH-00000000</div>
+            <h2>Thank you!</h2>
+            <p>Your donation has been received. You will get a confirmation email and 80G receipt (if applicable) within
+                24 hours.</p>
+            <button class="close-btn" onclick="closeSuccess()">Done</button>
+        </div>
+    </div>
+
+    <script src="donate_form.js"></script>
+</body>
+</html>

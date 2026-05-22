@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Thank You</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #fff3e0, #ffe0b2);
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #ff8c42;
+}
+
+.data-box {
+    margin-top: 20px;
+}
+
+.data-item {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.data-item b {
+    color: #333;
+}
+
+#btn {
+    display: block;
+    margin: 25px auto 0;
+    background-color: #ff8c42;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+#btn:hover {
+    background-color: #e6762f;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+<h2>✅ Form Submitted Successfully!</h2>
+
+<div id="output" class="data-box"></div>
+
+<a href="adopt.html">
+    <button id="btn">Go Back</button>
+</a>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+let output = "<h3>Your Submitted Data:</h3>";
+
+for (let [key, value] of params.entries()) {
+    output += "<div class='data-item'><b>" + key + "</b>: " + value + "</div>";
+}
+
+document.getElementById("output").innerHTML = output;
+</script>
+
+</body>
+</html>

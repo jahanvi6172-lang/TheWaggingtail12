@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – The Wagging Tail</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+  <!-- TOP NAV -->
+   <header class="navbar">
+    <div class="logo">🐾 The Wagging Tail</div>
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">☰</label>
+    <nav class="nav">
+        <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about_us.html">About Us</a></li>
+              <li><a href="adopt.html">Adopt</a></li>
+              <li><a href="donate.html">Donate</a></li>
+              <li><a href="volunteer.html">Volunteer</a></li>
+              <li><a href="medical.html">Rescue & medical help</a></li>
+              <li><a href="shelter.html">Shelter</a></li>
+              <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+  <!-- HERO BANNER -->
+  <section class="hero-banner">
+    <div class="hero-left-panel">
+      <span class="hero-small-tag">📬 Reach Out</span>
+      <h1 class="hero-heading">Be a Voice <br><span>for the Voiceless</span></h1>
+      <div class="hero-line"></div>
+      <p class="hero-text">Whether you want to adopt, donate, volunteer, or simply say hello — we're always happy to hear from you.</p>
+      <div class="big-paw">🐾</div>
+    </div>
+    <div class="hero-right-panel">
+      <img src="img/contact.jpeg" alt="Happy dog" />
+      
+    </div>
+  </section>
+
+
+
+  <section class="reach-section">
+
+  <div class="reach-wrapper">
+
+    <div class="reach-image">
+      <img src="img\inqueyregister.jpg.jpeg">
+
+      <div class="reach-overlay">
+        <p>Every message can become a second chance 🐾</p>
+      </div>
+    </div>
+
+    <div class="reach-content">
+
+      <p class="small-label">🐶 Reach & Rescue</p>
+
+      <h2 class="section-heading">
+        Small Actions <br>
+        Create Big Changes
+      </h2>
+
+      <p class="section-text">
+        Whether you're reporting a rescue case, looking to adopt,
+        or simply wanting to help stray dogs, our team is always ready
+        to connect with caring people like you.
+      </p>
+
+      <div class="support-list">
+
+        <div class="support-item">
+          <div class="support-icon">🐕</div>
+
+          <div class="support-text">
+            <h3>Adoption Guidance</h3>
+
+            <p>
+              We help families choose loving companions and guide them through the adoption process.
+            </p>
+          </div>
+        </div>
+
+        <div class="support-line"></div>
+
+        <div class="support-item">
+          <div class="support-icon">🚑</div>
+
+          <div class="support-text">
+            <h3>Emergency Rescue</h3>
+
+            <p>
+              Found an injured or abandoned stray? Reach out quickly and our rescue volunteers will respond.
+            </p>
+          </div>
+        </div>
+
+        <div class="support-line"></div>
+
+        <div class="support-item">
+          <div class="support-icon">🤝</div>
+
+          <div class="support-text">
+            <h3>Volunteer & Support</h3>
+
+            <p>
+              Join feeding drives, shelter care, donation campaigns, and help us give dogs safer lives.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+ 
+
+  <section class="message-section">
+    <div class="message-wrapper">
+
+      <div class="message-photo">
+        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=800&q=80" alt="Dog and owner" />
+        <div class="quote-box">
+          <div class="quote-emoji">💬</div>
+          <p>"Every dog that finds a home starts with a single conversation."</p>
+          <strong>— The Wagging Tail Team</strong>
+        </div>
+        
+      </div>
+
+      <div class="contact-form">
+        <h2 class="form-heading">Send Us a Message</h2>
+        <p class="form-subtext">Fill in the form and we'll get back to you soon.</p>
+
+
+        <div class="two-col-row">
+          <div class="field-group">
+            <label class="field-label">Full Name *</label>
+            <input type="text" id="full-name" placeholder="Your name" />
+            <span class="field-error" id="name-error">Please enter your name</span>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Email *</label>
+            <input type="email" id="email-address" placeholder="your@email.com" />
+            <span class="field-error" id="email-error">Please enter a valid email</span>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label">Subject *</label>
+          <input type="text" id="subject-line" placeholder="What is this about?" />
+          <span class="field-error" id="subject-error">Please enter a subject</span>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label">Message *</label>
+          <textarea id="user-message" placeholder="Tell us how we can help..."></textarea>
+          <span class="field-error" id="message-error">Please enter a message</span>
+        </div>
+
+        <div class="success-notice" id="success-notice">
+          ✅ Thank you! Your message has been sent. We'll be in touch soon.
+        </div>
+
+        <button type="button" class="submit-btn" onclick="sendWhatsapp()">
+   Send Message →
+</button>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>🐾 The Wagging Tail</h3>
+        <p>Rescuing, feeding, treating, and finding homes for stray dogs since 2015.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="adopt.html">Adopt a Dog</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>Email: hello@wagging-tail.org</p>
+        <p>Phone: +1 (234) 567-890</p>
+      </div>
+      <div class="footer-col">
+        <h3>Follow Us</h3>
+        <div class="social-row">
+          <a href="https://www.facebook.com" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.12 8.44 9.88v-6.99H8.08v-2.89h2.36V9.41c0-2.33 1.39-3.62 3.52-3.62 1.02 0 2.09.18 2.09.18v2.3h-1.18c-1.17 0-1.53.73-1.53 1.48v1.77h2.61l-.42 2.89h-2.19v6.99C18.34 21.12 22 16.99 22 12z"/></svg>
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2c1.65 0 3 1.35 3 3v10c0 1.65-1.35 3-3 3H7c-1.65 0-3-1.35-3-3V7c0-1.65 1.35-3 3-3h10zm-5 3a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-2.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/></svg>
+          </a>
+          <a href="https://www.twitter.com" target="_blank">
+            <svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.3 4.3 0 001.88-2.37 8.59 8.59 0 01-2.72 1.04 4.28 4.28 0 00-7.3 3.9A12.14 12.14 0 013 4.79a4.28 4.28 0 001.32 5.71 4.25 4.25 0 01-1.94-.54v.05a4.28 4.28 0 003.44 4.19 4.3 4.3 0 01-1.93.07 4.28 4.28 0 004 2.97A8.6 8.6 0 012 19.54a12.14 12.14 0 006.56 1.92c7.88 0 12.2-6.53 12.2-12.2 0-.19 0-.39-.01-.58A8.72 8.72 0 0022.46 6z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr />
+    <p class="footer-bottom-text">© 2026 The Wagging Tail. All rights reserved.</p>
+  </footer>
+
+  <script>
+
+function sendWhatsapp(){
+
+    let name = document.getElementById("full-name").value;
+
+    let email = document.getElementById("email-address").value;
+
+    let subject = document.getElementById("subject-line").value;
+
+    let message = document.getElementById("user-message").value;
+
+    if(name == "" || email == "" || subject == "" || message == ""){
+        alert("Fill all fields");
+    }
+
+    else{
+
+        window.open(
+        "https://wa.me/917814580259?text=Name: "
+        + name +
+        " Email: "
+        + email +
+        " Subject: "
+        + subject +
+        " Message: "
+        + message
+        );
+
+    }
+
+}
+
+</script>
+ 
+
+
+</body>
+</html>

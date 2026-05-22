@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Adoption Form</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #fff3e0, #ffe0b2);
+}
+
+/* Card */
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #ff8c42;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 10px 25px;
+    background: #ff8c42;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: auto; 
+}
+
+button:hover {
+    background: #e6762f;
+}
+</style>
+
+<script>
+function validateForm() {
+    let age = document.forms["adoptForm"]["age"].value;
+    let phone = document.forms["adoptForm"]["phone"].value;
+
+    if (age < 18) {
+        alert("You must be at least 18 years old to adopt.");
+        return false;
+    }
+
+    if (phone.length != 10) {
+        alert("Enter a valid 10-digit phone number.");
+        return false;
+    }
+
+    alert("Form submitted successfully!");
+    return true;
+}
+
+
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+<h1>🐶 Adoption Form</h1>
+
+<form name="adoptForm" method="GET" action="thankyou.html" onsubmit="return validateForm()">
+
+<label>Email *</label>
+<input type="email" name="email" required>
+
+<label>Name of the Dog *</label>
+<input type="text" name="dog_name" required>
+
+<label>Your full name *</label>
+<input type="text" name="full_name" required>
+
+<label>Age *</label>
+<input type="number" name="age" required>
+
+<label>Profession *</label>
+<input type="text" name="profession" required>
+
+<label>Phone Number *</label>
+<input type="tel" name="phone" required>
+
+<label>Area in India *</label>
+<input type="text" name="area" required>
+
+<label>House Type *</label>
+<select name="house_type">
+<option>Apartment</option>
+<option>Individual house</option>
+<option>Other</option>
+</select>
+
+<label>Ownership *</label>
+<select name="ownership">
+<option>Own House</option>
+<option>Rented</option>
+</select>
+
+<label>Landlord Permission *</label>
+<select name="landlord">
+<option>Yes</option>
+<option>No</option>
+<option>Yet to ask</option>
+</select>
+
+<label>Family Agreement *</label>
+<select name="family">
+<option>Yes</option>
+<option>No</option>
+<option>Yet to Ask</option>
+</select>
+
+<label>Who lives with you? *</label>
+<textarea name="family_details" required></textarea>
+
+<label>Raised a pet before? *</label>
+<select name="past_pet">
+<option>Yes</option>
+<option>No</option>
+</select>
+
+<label>If yes, details</label>
+<textarea name="pet_details"></textarea>
+
+<label>Where will Dog be raised? *</label>
+<select name="place">
+<option>Inside house</option>
+<option>Indoors/Outdoors</option>
+<option>Outdoors</option>
+<option>Covered balcony</option>
+</select>
+
+<label>House Dog-proofed? *</label>
+<select name="dog_proof">
+<option>Yes</option>
+<option>No</option>
+<option>Want to know</option>
+</select>
+
+<label>Alone hours per day *</label>
+<input type="number" name="alone_hours" min="0" max="10">
+
+<label>Pay for sterilization? *</label>
+<select name="sterilization">
+<option>Yes</option>
+<option>No</option>
+<option>Want to know</option>
+</select>
+
+<label>Diet *</label>
+<select name="diet">
+<option>Packaged food</option>
+<option>Rice/Rotis</option>
+<option>Milk & eggs</option>
+<option>Chicken/fish</option>
+<option>Vegetarian</option>
+<option>As advised</option>
+</select>
+
+<label>Primary caretaker *</label>
+<input type="text" name="caretaker">
+
+<label>Anything else *</label>
+<textarea name="extra"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+</div>
+
+</body>
+</html>
